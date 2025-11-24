@@ -1,0 +1,4 @@
+﻿id,name,city,zip,address,latitude,longitude,state_id,state_name,is_virtual_station,capacity,network_id,network_name
+251,Kornhausplatz,Bern,3011,Kornhausplatz 20,46.948813,7.447638,1,Active,TRUE,13,5,Bern
+311,Kapellenstrasse BFF,Bern,3011,Kapellenstrasse 8,46.9442197,7.4366739,1,Active,TRUE,10,5,Bern
+816,UPD Neuhaus,Ittigen,3063,u. Zollgasse 99,46.9694975302973,7.48580479059076,1,Active,TRUE,80,5,Bern

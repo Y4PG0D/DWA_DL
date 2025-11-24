@@ -1,0 +1,255 @@
+﻿id,name,city,zip,address,latitude,longitude,state_id,state_name,is_virtual_station,capacity,network_id,network_name
+251,Kornhausplatz,Bern,3011,Kornhausplatz 20,46.948813,7.447638,1,Active,TRUE,13,5,Bern
+311,Kapellenstrasse BFF,Bern,3011,Kapellenstrasse 8,46.9442197,7.4366739,1,Active,TRUE,10,5,Bern
+816,UPD Neuhaus,Ittigen,3063,u. Zollgasse 99,46.9694975302973,7.48580479059076,1,Active,TRUE,80,5,Bern
+329,CÃ¤cilienplatz,Bern,3007,Brunnmattstrasse 55,46.94167,7.42598,1,Active,TRUE,10,5,Bern
+318,Monbijoustrasse,Bern,3007,Monbijoustrasse 61,46.9410334,7.4359176,1,Active,TRUE,10,5,Bern
+473,Predigergasse,Bern,3011,Predigergasse 6,46.9491966,7.445947,1,Active,TRUE,27,5,Bern
+312,Ka-We-De,Bern,3005,JubilÃ¤umsstrasse 99,46.935648,7.445895,1,Active,TRUE,6,5,Bern
+226,Uni Mittelstrasse,Bern,3012,Mittelstrasse 38,46.9557805,7.4352658,1,Active,TRUE,10,5,Bern
+122,SBB Wylerpark,Bern,3014,Wylerstrasse 123,46.9613082,7.4466679,1,Active,TRUE,29,5,Bern
+260,Postgasse,Bern,3011,Postgasse 66,46.9486794,7.4532728,1,Active,TRUE,8,5,Bern
+867,Welle 7 Velostation (06:00-22:00) INSIDE the building!,Bern,3008,MerkurgÃ¤ssli,46.9477816,7.4365087,1,Active,TRUE,80,5,Bern
+196,Wankdorf Bhf SÃ¼d,Bern,3014,Wankdorffeldstrasse 2,46.9665865,7.4639627,1,Active,TRUE,26,5,Bern
+254,Nydegg,Bern,3011,Nydeggasse 13,46.9486345,7.4567436,1,Active,TRUE,8,5,Bern
+480,Beaumont,Bern,3007,Seftigenstrasse 41,46.9371088,7.4322402,1,Active,TRUE,21,5,Bern
+294,Hallerstrasse West,Bern,3012,ZÃ¤hringerstrasse 4,46.9536116321804,7.43727607294847,3,Active (empty),TRUE,10,5,Bern
+299,Waldmeisterstrasse,Bern,3018,Waldmeisterstrasse 36,46.9399346,7.3825121,1,Active,TRUE,10,5,Bern
+374,SwissBikePark Oberried,Niederscherli,3145,OberriedgÃ¤ssli 6,46.8892273710503,7.36705754482526,1,Active,TRUE,80,5,Bern
+319,Post IT Zollikofen,Zollikofen,3052,Webergutstrasse 12,47.00268,7.44109,3,Active (empty),TRUE,16,5,Bern
+261,Ringoltingenstrasse,Bern,3006,Ringoltingenstrasse 21,46.9366583,7.4679887,1,Active,TRUE,10,5,Bern
+597,Museen Bernastrasse,Bern,3005,Bernastrasse 23,46.941383,7.448788,1,Active,TRUE,40,5,Bern
+416,SteinhÃ¶lzli,KÃ¶niz,3097,Kirchstrasse 6a,46.93046,7.428167,1,Active,TRUE,19,5,Bern
+908,Sportweg,Liebefeld,3097,Sportweg 34,46.9331799792084,7.41711316992584,3,Active (empty),TRUE,19,5,Bern
+300,Wander,Bern,3007,WeissenbÃ¼hlweg 36,46.9371912,7.4360892,1,Active,TRUE,10,5,Bern
+823,Oberfeld,Ostermundigen,3072,Kirschbaumweg 1,46.956112527332,7.49831272813297,1,Active,TRUE,80,5,Bern
+320,Mattelift,Bern,3011,Badgasse 21,46.946466,7.452518,1,Active,TRUE,10,5,Bern
+825,Waldheimstrasse,Ostermundigen,3072,Bachstrasse 5-1,46.9512390763876,7.48704000661223,1,Active,TRUE,80,5,Bern
+459,RÃ¶merweg,Bern,3013,Turnweg 19,46.958241,7.4474859,1,Active,TRUE,32,5,Bern
+353,Bahnhofplatz Mobile Station Bern 4,Bern,3011,Spitalgasse 44,46.94831,7.44035,1,Active,TRUE,80,5,Bern
+258,Theaterplatz,Bern,3011,Theaterplatz 4,46.9475995,7.4473498,1,Active,TRUE,10,5,Bern
+220,Dammweg TX Group AG,Bern,3013,Dammweg 9,46.9559178,7.4467885,1,Active,TRUE,10,5,Bern
+456,Wankdorffeldstrasse,Bern,3014,Wankdorffeldstrasse 97,46.965031,7.4589906,1,Active,TRUE,40,5,Bern
+201,Fabrikstrasse (verschoben nach LÃ¤nggassstrasse),Bern,3012,Muesmatt,46.956024,7.425813,1,Active,TRUE,13,5,Bern
+202,Neufeldstrasse,Bern,3012,Neufeldstrasse 20,46.9565421,7.4317735,1,Active,TRUE,10,5,Bern
+347,Burgernziel,Bern,3006,Muristrasse 64,46.941479,7.466444,1,Active,TRUE,10,5,Bern
+174,Europaplatz,Bern,3008,Freiburgstrasse 130,46.9436036,7.4071777,1,Active,TRUE,32,5,Bern
+271,PostParc Velostation (06:00-22:00) INSIDE the building!,Bern,3008,Schanzenstrasse 5,46.9478563283609,7.43690398949043,1,Active,TRUE,26,5,Bern
+677,Stadtbachstrasse,Bern,3012,Pavillonweg 13,46.9491006878201,7.4332777862465,1,Active,TRUE,80,5,Bern
+555,MÃ¼hlenplatz,Bern,3011,Schifflaube 1,46.9465,7.455038,1,Active,TRUE,32,5,Bern
+417,Neuhausplatz,KÃ¶niz,3097,KÃ¶nizstrasse 249,46.9290381173881,7.41722619394576,1,Active,TRUE,32,5,Bern
+821,WegmÃ¼hlegÃ¤ssli,Ostermundigen,3072,Bernstrasse 96,46.9581520753218,7.49262092391869,1,Active,TRUE,80,5,Bern
+204,Falkenplatz,Bern,3012,LÃ¤nggassstrasse 7,46.9515508,7.4345382,1,Active,TRUE,10,5,Bern
+182,Stadion Wankdorf,Bern,3014,Morgartenstrasse 1,46.96274,7.46276,1,Active,TRUE,8,5,Bern
+550,Quartiergasse,Bern,3013,Quartiergasse 31,46.958014,7.444949,1,Active,TRUE,29,5,Bern
+673,Sternen Muri,Muri,3074,Thunstrasse 74a,46.9316748255154,7.48539130859075,1,Active,TRUE,80,5,Bern
+476,Kleine Schanze,Bern,3011,Schwanengasse 14,46.9459831,7.4394178,1,Active,TRUE,59,5,Bern
+198,Westside,Bern,3027,Riedbachstrasse 96,46.9439597,7.3746103,1,Active,TRUE,13,5,Bern
+663,Kleeplatz / Bollwerk,Bern,3011,Bollwerk 41,46.9518978644847,7.44204265990125,1,Active,TRUE,26,5,Bern
+307,FriedbÃ¼hlstrasse,Bern,3008,FriedbÃ¼hlstrasse 51,46.9480118466162,7.42189255648719,3,Active (empty),TRUE,10,5,Bern
+824,Ostermundigen Bahnhof (verschoben wegen Baustelle),Ostermundigen,3072,Poststrasse 31,46.956504,7.482886,1,Active,TRUE,80,5,Bern
+491,Wylerbad,Bern,3014,Scheibenstrasse 65c,46.9650342,7.4514649,1,Active,TRUE,32,5,Bern
+250,Waisenhausplatz,Bern,3011,Waisenhausplatz 21,46.9490849,7.4444363,1,Active,TRUE,10,5,Bern
+877,PapiermÃ¼hle Bahnhof,Ittigen,3063,PapiermÃ¼hlestrasse 172,46.974223463446,7.47681976384843,1,Active,TRUE,26,5,Bern
+244,Wyleregg,Bern,3014,Wylerstrasse 51,46.9603536,7.4485856,1,Active,TRUE,13,5,Bern
+117,Mingerstrasse,Bern,3006,Mingerstrasse 20,46.95675,7.46789,1,Active,TRUE,26,5,Bern
+478,Dampfzentrale,Bern,3005,Marzilistrasse 45,46.9406928,7.4431488,1,Active,TRUE,21,5,Bern
+552,Salem-Spital,Bern,3013,SchÃ¤nzlistrasse 33,46.952701,7.454585,1,Active,TRUE,32,5,Bern
+301,Steigerhubel,Bern,3008,Schlossstrasse 112,46.9440348,7.4120405,1,Active,TRUE,10,5,Bern
+815,UPD,Bern,3000,Bolligenstrasse 111,46.9652608267058,7.48102215793803,1,Active,TRUE,80,5,Bern
+252,Speichergasse PROGR,Bern,3011,Waisenhausplatz 28,46.949701998196,7.44441499979321,1,Active,TRUE,10,5,Bern
+481,Zieglerspital,Bern,3007,Heckenweg 63,46.9320203,7.4330474,1,Active,TRUE,32,5,Bern
+485,StÃ¤mpflistrasse,Bern,3008,Stoosstrasse 2,46.9432858,7.4144036,1,Active,TRUE,27,5,Bern
+176,Technopark,Bern,3018,Weidgasse 2,46.9358530715173,7.39035433312982,1,Active,TRUE,10,5,Bern
+467,Kirche St. Antonius,Bern,3018,Morgenstrasse 56,46.93992,7.3950333,3,Active (empty),TRUE,24,5,Bern
+230,Sattler-Gelateria,Bern,3012,Mittelstrasse 18,46.9547361,7.4333909,1,Active,TRUE,10,5,Bern
+225,Hochfeldstrasse,Bern,3012,LÃ¤nggassstrasse 74,46.955606122334,7.42804209010073,1,Active,TRUE,10,5,Bern
+259,Waldheim,Bern,3012,Freiestrasse 43,46.9539295,7.4267524,1,Active,TRUE,10,5,Bern
+414,BrÃ¼hlplatz,KÃ¶niz,3098,Schwarzenburgstrasse 236,46.926197,7.417231,1,Active,TRUE,37,5,Bern
+814,UPD Restaurant,Bern,3000,UPD Bern,46.96629170335,7.48318298315503,1,Active,TRUE,80,5,Bern
+894,Felsenaustrasse,Bern,3004,Felsenaustrasse 17,46.9725181317993,7.44140831122016,1,Active,TRUE,80,5,Bern
+893,FÃ¤hrstrasse,Bern,3004,FÃ¤hrstrasse 43,46.975510900023,7.44168098924039,1,Active,TRUE,80,5,Bern
+331,Brunnmattschulhaus,Bern,3007,Brunnmattstrasse 16,46.9458073,7.4270475,1,Active,TRUE,10,5,Bern
+914,Freibad Ostermundigen,Ostermundigen,3072,Dennigkofenweg 120,46.946499,7.491459,1,Active,TRUE,32,5,Bern
+843,StÃ¶ckacker SÃ¼d,Bern,3018,Bethlehemstrasse 118,46.9430395453277,7.40162777397191,1,Active,TRUE,80,5,Bern
+907,RBS Deisswil,Stettlen,3066,Bahnhofplatz 2,46.95751,7.514008,1,Active,TRUE,26,5,Bern
+302,Wabernstrasse,Bern,3007,Wabernstrasse 34,46.938576,7.437862,1,Active,TRUE,10,5,Bern
+667,Geisshubel Zollikofen,Zollikofen,3052,Im KlÃ¤yhof 2,46.9999691261994,7.44208705920275,1,Active,TRUE,80,5,Bern
+187,Schule Laubegg,Bern,3006,Schosshaldenstrasse 37,46.9471276546252,7.46573539047808,1,Active,TRUE,10,5,Bern
+309,FischermÃ¤tteli,Bern,3008,KÃ¶nizstrasse 73,46.9405957,7.418738,1,Active,TRUE,10,5,Bern
+882,Bodelenweg,KÃ¶niz,3172,Bodelenweg 100,46.9277448814764,7.37006935771942,1,Active,TRUE,16,5,Bern
+296,Stapfenacker,Bern,3018,BrÃ¼nnenstrasse 61,46.9439259,7.3853056,1,Active,TRUE,10,5,Bern
+215,Rosengarten Ost,Bern,3006,Reiterstrasse 19,46.9520639,7.4615809,1,Active,TRUE,10,5,Bern
+291,Markuskirche,Bern,3014,Winkelriedstrasse 56,46.9635131,7.4555218,1,Active,TRUE,80,5,Bern
+616,Bundesamt fÃ¼r Energie,Ittigen,3063,MÃ¼hlestrasse 4,46.975958,7.472646,1,Active,TRUE,48,5,Bern
+415,Entsorgungshof Werkhof,KÃ¶niz,3098,Muhlernstrasse 101,46.916092,7.418571,1,Active,TRUE,32,5,Bern
+592,Landoltstrasse,Bern,3007,BÃ¼renstrasse 1,46.9371814359424,7.43939787406106,1,Active,TRUE,29,5,Bern
+218,Breitfeld,Bern,3014,Weingartstrasse 59,46.961965,7.452968,1,Active,TRUE,10,5,Bern
+253,Uni Muesmatt,Bern,3012,Muesmattstrasse 29,46.9534004,7.4285549,1,Active,TRUE,13,5,Bern
+898,Altenbergstrasse,Bern,3013,Altenberg,46.950519,7.451593,1,Active,TRUE,80,5,Bern
+683,Rathausgasse,Bern,3000,Rathausgasse 31,46.9484716169739,7.45052930223503,1,Active,TRUE,80,5,Bern
+232,Helvetiaplatz Bern,Bern,3005,Marienstrasse,46.943994,7.449697,1,Active,TRUE,10,5,Bern
+462,Spitalacker Schulhaus,Bern,3013,Beundenfeldstrasse 13,46.9558281,7.4529965,1,Active,TRUE,29,5,Bern
+191,Stauffacherplatz,Bern,3014,Scheibenstrasse 13,46.9601162515972,7.45433486679719,1,Active,TRUE,10,5,Bern
+804,Worblaufen RBS Bahnhof,Ittigen,3048,Tiefenaustrasse 2,46.9794054409063,7.45718999793604,1,Active,TRUE,80,5,Bern
+217,Bahnhofplatz,Bern,3011,Spitalgasse 44,46.9483305,7.44079,1,Active,TRUE,88,5,Bern
+183,Sonnenhofspital,Bern,3006,Buchserstrasse 26,46.9432034,7.4735436,1,Active,TRUE,10,5,Bern
+666,Ziegelei MÃ¤rit,Zollikofen,3052,MÃ¤ritgasse 1,46.9973113049082,7.45879644196229,1,Active,TRUE,80,5,Bern
+484,Seilerstrasse,Bern,3011,Seilerstrasse 22,46.9456022,7.434734,1,Active,TRUE,24,5,Bern
+221,Ausser Betrieb: Fabrikstrasse Uni Bern,Bern,3012,Fabrikstrasse 2,46.9519742,7.4227466,2,Inactive,TRUE,10,5,Bern
+878,Los Lorentes Residences,Bern,3008,Murtenstrasse 147,46.9486709678549,7.40814733955886,3,Active (empty),TRUE,26,5,Bern
+912,BERNEXPO,Bern,3014,PapiermÃ¼hlestrasse 50,46.9610551290237,7.46543042345043,1,Active,TRUE,48,5,Bern
+680,Merzenacker,Bern,3006,Obere Zollgasse 94,46.9468528127132,7.48365462479147,1,Active,TRUE,32,5,Bern
+671,Wabern Zentrum,KÃ¶niz,3084,Waldblickstrasse 8,46.9289858556549,7.45027759082428,1,Active,TRUE,80,5,Bern
+486,Sanpol Bern,Bern,3008,Murtenstrasse 111,46.9503044,7.4145806,1,Active,TRUE,19,5,Bern
+321,MonbijoubrÃ¼cke,Bern,3007,Eigerstrasse 80,46.9396516214316,7.44024126184288,1,Active,TRUE,8,5,Bern
+308,Hallenbad Hirschengraben,Bern,3011,Maulbeerstrasse 17,46.9465416,7.4356627,1,Active,TRUE,13,5,Bern
+835,Gymnasium Neufeld,Bern,3012,Bremgartenstrasse 133,46.9588477835785,7.42920405838735,1,Active,TRUE,80,5,Bern
+676,SchÃ¶ngrÃ¼n-Vermont,Bern,3006,Weltistrasse 40,46.9461220614124,7.47581536651518,1,Active,TRUE,80,5,Bern
+195,LorrainebrÃ¼cke,Bern,3013,Lorrainestrasse 1,46.9543451,7.4453536,1,Active,TRUE,10,5,Bern
+118,SBB Hilfikerstrasse,Bern,3014,SchÃ¤delinstrasse 4,46.96845,7.46242,1,Active,TRUE,29,5,Bern
+193,Kasernenstrasse HKB,Bern,3014,Kasernenstrasse 13k,46.9552642,7.4593279,3,Active (empty),TRUE,10,5,Bern
+178,Kleefeld,Bern,3018,Rehhagstrasse,46.9372061436014,7.387227177905,1,Active,TRUE,10,5,Bern
+883,Schwimmhalle Neufeld,Bern,3012,NeubrÃ¼ckstrasse 133,46.9607984847885,7.43396412075349,1,Active,TRUE,80,5,Bern
+194,Kasernenwiese,Bern,3014,MilitÃ¤rstrasse 42,46.9586011364366,7.45693512025613,1,Active,TRUE,10,5,Bern
+214,Wallgasse,Bern,3011,Wallgasse 3,46.94626,7.43804,1,Active,TRUE,13,5,Bern
+830,Gasel BLS SwissBikePark,KÃ¶niz,3144,Schwarzenburgstrasse 574a,46.9008088831764,7.401061091966,1,Active,TRUE,16,5,Bern
+303,Zentrum Paul Klee,Bern,3006,Undo-endo 24a,46.95099,7.4726263,1,Active,TRUE,10,5,Bern
+590,Insel West,Bern,3008,FriedbÃ¼hlstrasse 52,46.9465446886009,7.42078111035824,1,Active,TRUE,29,5,Bern
+589,BrÃ¼nnenstrasse,Bern,3018,BrÃ¼nnenstrasse 80,46.9427868,7.3870759,1,Active,TRUE,26,5,Bern
+213,UniS,Bern,3012,Schanzeneckstrasse 1,46.9503428,7.435298,1,Active,TRUE,13,5,Bern
+298,Seminar,Bern,3006,Seminarstrasse 15,46.9427331,7.4595458,1,Active,TRUE,10,5,Bern
+682,Kirchbergerstrasse,Bern,3008,Kirchbergerstrasse 41,46.938845,7.4210796,1,Active,TRUE,80,5,Bern
+188,Viktoriaplatz,Bern,3013,Beundenfeldstrasse 2,46.9551830185243,7.45179907859118,1,Active,TRUE,10,5,Bern
+184,Tscharnergut,Bern,3027,Waldmannstrasse 31,46.9489732,7.3882333,1,Active,TRUE,8,5,Bern
+681,Weberstrasse,Bern,3007,Weberstrasse 25,46.9398716097055,7.42511303901235,1,Active,TRUE,80,5,Bern
+411,Niederwangen Bahnhof,KÃ¶niz,3098,Freiburgstrasse 554a,46.9257473,7.3770699,1,Active,TRUE,43,5,Bern
+349,Hauptsitz PubliBike,Bern,3015,Weltpoststrasse 5,46.938749276492,7.4752149651291,1,Active,TRUE,80,5,Bern
+326,BÃ¤renpark,Bern,3006,Grosser-Muristalden 4,46.9478691,7.4598938,1,Active,TRUE,10,5,Bern
+549,Forsthaus KVA / TBA,Bern,3008,Murtenstrasse 98,46.951735,7.416496,1,Active,TRUE,48,5,Bern
+189,Tellplatz,Bern,3014,Tellstrasse 20,46.9618565,7.4592662,1,Active,TRUE,8,5,Bern
+322,SchÃ¶neggweg - wegen Baustelle verschoben,Bern,3007,Zinggstrasse 24,46.934534,7.441946,1,Active,TRUE,10,5,Bern
+497,Breitenrainplatz,Bern,3013,Moserstrasse 33,46.9579458,7.4537747,1,Active,TRUE,26,5,Bern
+595,JubilÃ¤umsplatz,Bern,3005,JubilÃ¤umsplatz 2,46.9401806603487,7.4530437999624,1,Active,TRUE,26,5,Bern
+190,Tellstrasse EJPD,Bern,3014,Wankdorfstrasse 1,46.9603316,7.4614522,1,Active,TRUE,10,5,Bern
+670,Sandrain,KÃ¶niz,3098,Seftigenstrasse 186a,46.9313589644514,7.44604123488544,1,Active,TRUE,80,5,Bern
+306,Eigerplatz SÃ¼d,Bern,3007,Seftigenstrasse 1,46.9400198,7.4317782,1,Active,TRUE,10,5,Bern
+828,FussgÃ¤ngerzone BÃ¼mpliz,Bern,3000,BÃ¼mplizstrasse 112,46.941794,7.390649,1,Active,TRUE,32,5,Bern
+911,ZehendermÃ¤tteli,Bern,3004,Reichenbachstrasse 161,46.9797735494743,7.44392376394526,1,Active,TRUE,80,5,Bern
+292,Bundesgasse,Bern,3011,Bundesgasse 3,46.946604,7.441624,1,Active,TRUE,19,5,Bern
+548,StÃ¶ckacker Migros,Bern,3018,Bethlehemstrasse 106,46.944243,7.399437,1,Active,TRUE,26,5,Bern
+916,Bauhaus Fachcentren AG,Niederwangen BE,3172,Hallmattstrasse 32,46.9315436528368,7.37890527116095,1,Active,TRUE,80,5,Bern
+314,Haslerstrasse,Bern,3008,Haslerstrasse 4,46.9450822,7.4324521,1,Active,TRUE,10,5,Bern
+203,BierhÃ¼beli,Bern,3012,NeubrÃ¼ckstrasse 70,46.9569128,7.4376583,1,Active,TRUE,10,5,Bern
+175,Statthalterstrasse,Bern,3018,Freieckweg 2,46.9393577,7.3863865,1,Active,TRUE,6,5,Bern
+186,Bethlehem Kirche,Bern,3027,Murtenstrasse 266,46.9493284,7.3939866,1,Active,TRUE,10,5,Bern
+185,Bahnhof StÃ¶ckacker,Bern,3027,Untermattweg 36,46.946664,7.400752,1,Active,TRUE,10,5,Bern
+181,Bahnhof BÃ¼mpliz SÃ¼d,Bern,3018,BÃ¼mplizstrasse 187,46.9378963,7.3954739,1,Active,TRUE,13,5,Bern
+915,Greyerzstrasse,Bern,3013,Greyerzstrasse 27,46.9553286885875,7.44871510447844,1,Active,TRUE,80,5,Bern
+470,Schwabstrasse Kreisel,Bern,3018,Keltenstrasse 41,46.9438169,7.3955825,1,Active,TRUE,32,5,Bern
+422,Tram-Endstation,KÃ¶niz,3084,Seftigenstrasse 280,46.92775,7.453419,1,Active,TRUE,30,5,Bern
+551,Breitenrainstrasse,Bern,3013,Optingenstrasse 53-47,46.957107,7.450851,1,Active,TRUE,32,5,Bern
+895,Oberbottigen,Bern,3019,Hausmattweg 291,46.9353829,7.3500931,1,Active,TRUE,80,5,Bern
+674,Bahnhof GÃ¼mligen,Muri,3074,Worbstrasse 210,46.9335726191791,7.50507060913132,1,Active,TRUE,80,5,Bern
+229,Nationalbibliothek,Bern,3005,Helvetiastrasse 21,46.9412568,7.4507099,1,Active,TRUE,10,5,Bern
+740,HAFL Zollikofen,Zollikofen,3052,LÃ¤nggasse 85,46.9912845356196,7.46742522413544,1,Active,TRUE,80,5,Bern
+255,Pauluskirche Bern,Bern,3012,Freiestrasse 3,46.9526864,7.4299899,3,Active (empty),TRUE,10,5,Bern
+475,MÃ¼nster,Bern,3011,MÃ¼nstergasse 2,46.9475304,7.4521275,1,Active,TRUE,19,5,Bern
+420,Vidmar,KÃ¶niz,3097,KÃ¶nizstrasse 161,46.9356189,7.4165883,1,Active,TRUE,40,5,Bern
+479,Neufeldstrasse Ost,Bern,3012,Neufeldstrasse 129,46.9581458,7.4349895,3,Active (empty),TRUE,21,5,Bern
+352,Thunplatz,Bern,3005,Thunplatz 52,46.9403,7.458608,1,Active,TRUE,10,5,Bern
+199,Bahnhof BÃ¼mpliz Nord,Bern,3018,MÃ¼hledorfstrasse 20,46.9456501,7.3901001,1,Active,TRUE,13,5,Bern
+889,RBS Moosseedorf,Moosseedorf,3302,Sandstrasse 9,47.015385,7.48331,1,Active,TRUE,32,5,Bern
+333,EgghÃ¶lzli,Bern,3006,EgghÃ¶lzlistrasse 3A,46.9366358082799,7.47583116581814,1,Active,TRUE,10,5,Bern
+315,Marzilibad,Bern,3005,BrÃ¼ckenstrasse,46.9421448743568,7.44250450230305,1,Active,TRUE,64,5,Bern
+197,BachmÃ¤tteli,Bern,3018,Bottigenstrasse 9,46.9394841,7.3899968,3,Active (empty),TRUE,6,5,Bern
+477,Innere Enge,Bern,3012,Engestrasse 54a,46.9616862,7.4396136,1,Active,TRUE,32,5,Bern
+418,Wabern Bahnhof,KÃ¶niz,3084,Bahnhofstrasse 16,46.9287838018651,7.446101,1,Active,TRUE,32,5,Bern
+216,SchÃ¶nburg,Bern,3013,Spitalackerstrasse 12,46.9538192,7.4581813,1,Active,TRUE,8,5,Bern
+482,Friedheimweg SECO,Bern,3007,Friedheimweg 9f,46.9364423,7.437876,1,Active,TRUE,27,5,Bern
+313,Jolimontstrasse,Bern,3006,Jolimontstrasse 18,46.9415535,7.4708855,1,Active,TRUE,10,5,Bern
+665,Liebefeld Park,KÃ¶niz,3098,BÃ¼ndenackerstrasse 1,46.9296252765802,7.42094145446589,3,Active (empty),TRUE,80,5,Bern
+554,Ostermundigerstrasse,Bern,3006,Ostermundigenstrasse 36,46.95251,7.467399,1,Active,TRUE,26,5,Bern
+256,Zentweg,Bern,3006,Zentweg 23,46.9554825321505,7.47690461077349,1,Active,TRUE,6,5,Bern
+231,Hallerstrasse,Bern,3012,Hallerstrasse 9,46.9524539,7.4354213,1,Active,TRUE,10,5,Bern
+222,Hochschulzentrum von Roll,Bern,3012,Fabrikstrasse 14,46.9534366,7.4239308,1,Active,TRUE,10,5,Bern
+591,Insel Haupteingang,Bern,3008,Freiburgstrasse 15,46.9475569,7.4266947,1,Active,TRUE,120,5,Bern
+228,Mittelstrasse SÃ¼d,Bern,3012,Mittelstrasse 5,46.9534206,7.4328277,1,Active,TRUE,10,5,Bern
+328,BÃ¼mpliz Post,Bern,3018,Keltenstrasse 106,46.9417265,7.3930062,1,Active,TRUE,10,5,Bern
+594,Wankdorf Sporthalle,Bern,3014,PapiermÃ¼hlestrasse 91,46.9644796,7.466948,1,Active,TRUE,26,5,Bern
+180,GÃ¤belbach,Bern,3027,Colombstrasse 11,46.947829,7.377815,1,Active,TRUE,6,5,Bern
+668,JÃ¤gerweg,KÃ¶niz,3097,Schwarzenburgstrasse 105,46.9336938609588,7.42340710663763,1,Active,TRUE,80,5,Bern
+602,Zollikofen Bahnhof,Zollikofen,3052,Bernstrasse 189,47.000176,7.461966,1,Active,TRUE,32,5,Bern
+829,ThÃ¶rishaus Dorf SBB SwissBikePark,ThÃ¶rishaus,3174,Sensemattstrasse 21,46.893728,7.351758,1,Active,TRUE,80,5,Bern
+897,Wyttenbachstrasse,Bern,3013,SchÃ¤nzlihalde 30,46.9538499466758,7.44692172805685,1,Active,TRUE,80,5,Bern
+511,Spital Tiefenau,Bern,3004,Tiefenaustrasse 110,46.974841,7.453275,1,Active,TRUE,40,5,Bern
+772,Gurten Kulm,KÃ¶niz,3084,Gurten - Park im GrÃ¼nen,46.9191591,7.4383865,1,Active,TRUE,80,5,Bern
+903,Cinedome Muri,Muri bei Bern,3073,Feldstrasse 32,46.92692,7.503482,1,Active,TRUE,16,5,Bern
+468,Waldmannstrasse,Bern,3027,Waldmannstrasse 5,46.947308455622,7.39321071179631,1,Active,TRUE,29,5,Bern
+483,Beaumontweg,Bern,3007,Schwarzenburgstrasse 21,46.9390885,7.4286407,1,Active,TRUE,27,5,Bern
+545,Egelsee,Bern,3006,Ensingerstrasse 3,46.943536,7.463293,1,Active,TRUE,32,5,Bern
+884,Ittigen Bahnhof,Ittigen,3063,Worblentalstrasse 86,46.973323,7.484832,1,Active,TRUE,24,5,Bern
+177,Holenackerstrasse,Bern,3027,Holenackerstrasse 24,46.9494174328772,7.38145436648423,1,Active,TRUE,80,5,Bern
+332,Egelgasse-Ostring,Bern,3006,Egelgasse 72,46.943804,7.4694264,1,Active,TRUE,6,5,Bern
+726,Wylergut,Bern,3013,DÃ¤ndlikerweg 48,46.9647833374251,7.44840378102334,1,Active,TRUE,80,5,Bern
+596,Schwarztorstrasse,Bern,3007,Schwarztorstrasse 71,46.9446088,7.4290739,3,Active (empty),TRUE,26,5,Bern
+547,Luisenstrasse,Bern,3005,Luisenstrasse 18,46.942351,7.452777,1,Active,TRUE,29,5,Bern
+325,Bahnhof WeissenbÃ¼hl,Bern,3007,SÃ¼dbahnhofstrasse 14b,46.9360173,7.4300596,1,Active,TRUE,13,5,Bern
+669,Unterzollikofen Bahnhof,Zollikofen,3052,Bernstrasse 90d,46.9920909401918,7.45733779389762,1,Active,TRUE,80,5,Bern
+457,Kursaal,Bern,3013,Sonnenbergstrasse 14,46.9525271,7.4498355,1,Active,TRUE,27,5,Bern
+474,Depotstrasse,Bern,3012,Depotstrasse 2,46.9501048,7.4283779,3,Active (empty),TRUE,27,5,Bern
+114,Engehalde,Bern,3012,Engehaldenstrasse 26,46.9566007,7.4402185,1,Active,TRUE,32,5,Bern
+412,Bellevuestrasse,KÃ¶niz,3095,Bellevuestrasse 75,46.9266467,7.4359484,1,Active,TRUE,32,5,Bern
+317,Kocherpark,Bern,3008,Effingerstrasse 27,46.9460279,7.4332165,1,Active,TRUE,6,5,Bern
+466,Holenacker Station,Bern,3027,Bethlehem b. Bern Holenacker,46.9486216,7.3827534,1,Active,TRUE,24,5,Bern
+121,SBB Poststrasse,Ostermundigen,3072,Poststrasse 5,46.956956,7.48287,1,Active,TRUE,13,5,Bern
+675,Burgfeld,Bern,3006,Mittelholzerstrasse 30,46.95906857,7.47775778,3,Active (empty),TRUE,80,5,Bern
+464,Melchiorstrasse,Bern,3027,Kasparstrasse 15a,46.9523752,7.3914921,1,Active,TRUE,32,5,Bern
+372,GVB,Ittigen,3063,PapiermÃ¼hlestrasse 130,46.970948,7.472052,1,Active,TRUE,80,5,Bern
+316,Marzilibahn,Bern,3005,BrÃ¼ckenstrasse 20,46.9446775,7.4432641,1,Active,TRUE,10,5,Bern
+119,PostAuto Engehalde,Bern,3012,Engehaldenstrasse 37,46.9575277663119,7.4405762395218,1,Active,TRUE,40,5,Bern
+227,Unitobler Ost,Bern,3012,Muesmattstrasse 45,46.9545136,7.4294963,1,Active,TRUE,13,5,Bern
+890,Lochacker Moosseedorf,Moosseedorf,3302,Lochackerweg 5,47.012883,7.469947,1,Active,TRUE,24,5,Bern
+323,Restaurant DÃ¤hlhÃ¶lzli,Bern,3005,Tierparkweg 2,46.9336462800418,7.44822574450095,1,Active,TRUE,13,5,Bern
+834,GÃ¼terstrasse (verschoben wegen Baustelle),Bern,3008,GÃ¼terstrasse 21-9,46.947801,7.416722,1,Active,TRUE,80,5,Bern
+458,Giacomettistrasse,Bern,3006,Giacomettistrasse 25,46.9458027,7.4729321,1,Active,TRUE,29,5,Bern
+212,Guisanplatz Expo,Bern,3006,Mingerstrasse 4,46.958717,7.4646494,1,Active,TRUE,64,5,Bern
+546,Elfenauweg,Bern,3006,Elfenauweg 6a,46.939462,7.46973,1,Active,TRUE,29,5,Bern
+822,Zollgasse,Ostermundigen,3072,Untere Zollgasse 4,46.95812,7.48801,1,Active,TRUE,80,5,Bern
+257,Simsonbrunner,Bern,3011,Kramgasse 40,46.9480422,7.4502406,1,Active,TRUE,8,5,Bern
+461,Bethlehemstrasse SÃ¤ge,Bern,3027,Untermattweg 80,46.9470671,7.3957642,1,Active,TRUE,19,5,Bern
+465,Fellerstrasse,Bern,3027,Fellerstrasse 30,46.9469477276955,7.38894835383832,1,Active,TRUE,19,5,Bern
+324,Schenkstrasse,Bern,3008,Huberstrasse 2,46.94588,7.41549,1,Active,TRUE,10,5,Bern
+842,Weidmattweg,Bern,3018,Weidmattweg 1,46.9365890607883,7.39547468708131,1,Active,TRUE,80,5,Bern
+179,Schwabgut,Bern,3018,Schwabstrasse 10,46.9454695,7.3928104,1,Active,TRUE,6,5,Bern
+471,Weyermannshaus Bad,Bern,3027,StÃ¶ckackerstrasse 9,46.9477443426029,7.40357158919319,1,Active,TRUE,32,5,Bern
+463,Allmendstrasse,Bern,3014,Allmendstrasse 24,46.9593467,7.4518043,1,Active,TRUE,29,5,Bern
+224,Unitobler West,Bern,3012,Lerchenweg 37,46.9541456,7.4307168,1,Active,TRUE,10,5,Bern
+304,Zieglerstrasse,Bern,3007,Zieglerstrasse 62,46.9429736,7.4302386,1,Active,TRUE,10,5,Bern
+192,Wankdorf Bhf Nord,Bern,3014,TrÃ¼sselstrasse,46.9677817,7.4646494,1,Active,TRUE,32,5,Bern
+295,Sporthalle Weissenstein,Bern,3008,Hardeggerstrasse 1,46.9371056,7.4178248,1,Active,TRUE,21,5,Bern
+896,Riedbach Bahnhof,Bern,3020,Bottigenstrasse 397b,46.9412774,7.3351513,1,Active,TRUE,80,5,Bern
+593,Tiefenau Bahnhof,Bern,3004,Tiefenaustrasse 109,46.97293,7.450856,1,Active,TRUE,38,5,Bern
+421,KÃ¶niz Zentrum,KÃ¶niz,3098,BlÃ¤uacker 10,46.9229774,7.4141121,1,Active,TRUE,45,5,Bern
+899,Studerstrasse,Bern,3004,Studerstrasse 62,46.9659338901952,7.44160952607623,1,Active,TRUE,80,5,Bern
+219,BÃ¼hlstrasse Uni,Bern,3012,BÃ¼hlstrasse 37,46.9514853,7.4303815,1,Active,TRUE,16,5,Bern
+841,Wittigkofen,Bern,3015,Jupiterstrasse 1,46.9384467183144,7.4808033698062,1,Active,TRUE,80,5,Bern
+469,Riedbachstrasse Park,Bern,3027,Riedbachstrasse 77,46.9450382,7.3791687,1,Active,TRUE,32,5,Bern
+348,Rossfeld,Bern,3004,Rossfeldstrasse 7,46.9717953277856,7.44576189083437,1,Active,TRUE,10,5,Bern
+648,Open 07:00 - 18:00 In der Velostation SchanzenbrÃ¼cke,Bern,3012,Velostation Parkterrasse,46.949233,7.436822,1,Active,TRUE,80,5,Bern
+327,Anshelmstrasse,Bern,3005,Aegertenstrasse 49,46.938964,7.4476281,1,Active,TRUE,16,5,Bern
+330,BrÃ¼ckenstrasse BFH,Bern,3005,BrÃ¼ckenstrasse 73,46.9427163,7.4410406,1,Active,TRUE,13,5,Bern
+423,Camping Eichholz,KÃ¶niz,3084,Strandweg 49,46.933129,7.455933,1,Active,TRUE,48,5,Bern
+419,Liebefeld Bahnhof,KÃ¶niz,3097,Stationsstrasse 1,46.93036,7.41929,3,Active (empty),TRUE,32,5,Bern
+460,Stauffacherstrasse,Bern,3014,Stauffacherstrasse 65,46.9662414,7.4558243,1,Active,TRUE,19,5,Bern
+223,Hauptgebaude Uni Bern,Bern,3012,Falkenplatz 4,46.9506632,7.4370414,1,Active,TRUE,16,5,Bern
+826,INFORAMA Zollikofen,Zollikofen,3052,RÃ¼tti 10,46.988369990781,7.46331996814385,1,Active,TRUE,80,5,Bern
+310,Freies Gymnasium,Bern,3012,Hochfeldstrasse 115,46.9593340387411,7.43490926849873,1,Active,TRUE,10,5,Bern
+293,Casinoplatz,Bern,3011,Casinoplatz 3,46.9465196,7.4481457,1,Active,TRUE,80,5,Bern
+305,Eigerplatz,Bern,3007,MÃ¼hlemattstrasse 55,46.9416773,7.43188762,1,Active,TRUE,16,5,Bern
+472,Junkerngasse,Bern,3011,Junkerngasse 30,46.9477995,7.454056,1,Active,TRUE,21,5,Bern
+290,Nationalbank,Bern,3011,Inselgasse 1,46.9468880894724,7.4458304181866,1,Active,TRUE,32,5,Bern
+262,BÃ¶cklinstrasse,Bern,3006,Brunnadernstrasse 20,46.9416249,7.4631929,1,Active,TRUE,10,5,Bern
+553,Loryplatz,Bern,3008,KÃ¶nizstrasse 6,46.944672,7.422308,1,Active,TRUE,29,5,Bern
+413,KÃ¶niz Bahnhof,KÃ¶niz,3098,Sonnenweg 22,46.9250228,7.4154375,1,Active,TRUE,40,5,Bern
+371,Elfenau,Bern,3006,Elfenauweg 92,46.933433,7.466467,1,Active,TRUE,10,5,Bern
