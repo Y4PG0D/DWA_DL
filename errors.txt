@@ -1,0 +1,5 @@
+- Lambda Layers does not include all packages, use layer from prof plus aws panda layer
+- Add environement variables DB_NAME, USER, PASSWORD and ENDPOINT
+- Import Random
+- Add timout timer and increase it to 2 minutes under configuration
+- set inbound rules to accept all traffic from 0.0.0.0/0
