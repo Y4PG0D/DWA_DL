@@ -1,7 +1,7 @@
 import csv
 
-INPUT_FILE = "DWA_DL/static_data/publibike_stations.csv"
-OUTPUT_FILE = "publibike_stations_cleaned.csv"
+INPUT_FILE = "DWA_DL/static_data/publibike_stations_mini.csv"
+OUTPUT_FILE = "publibike_stations_mini_cleaned.csv"
 STATION_COL = ["name", "address"]  # change if your column has a different name
 
 # Mapping umlauts to ASCII equivalents
